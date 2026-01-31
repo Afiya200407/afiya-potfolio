@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="Pstylesheet.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+</head>
+<body>
+<div id="header">
+    <div class="container">
+        <nav>
+            <img src="Afiya1-Photoroom.png" class="logo">
+            <ul id="sidemenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i class="fas fa-times" onclick="closemenu()"></i>
+            </ul>
+            <i class="fas fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="header-text">
+            <h1>Information Technology</h1>
+            <h2>Hi, I am <span>Afiya Anees</span><br>from India</h2>
+        </div>
+    </div>
+</div>
+<!-------about-me-------------------------->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="AfiyaPhotoNew.jpg">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p>I am Afiya Anees, studied in the field of Information Technology at Asia Pacific University of Technology & Innovation (APU) Malaysia, specializing in Cloud Engineering with a dual certification from De Montfort University, UK. With a strong academic foundation and hands-on experience. I enjoy building solutions, exploring cloud infrastructures, and contributing to projects that strengthen my technical and professional abilities.</p>
+                
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                    <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                    <p class="tab-links" onclick="opentab('education')">Education</p>
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>Cloud Architecture</span></li>
+                        <li><span>Data Management</span></li>
+                        <li><span>Network Security</span></li>
+                        <li><span>AWS Cloud Services</span></li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>2024</span><br>Internship at SPARK Programme, APU</li>
+                        <li><span>2025 & 2024</span><br>Volunteered for Great Game Week, APU</li>
+                        <li><span>2025</span><br>Volunteered for Red Game Jam Week, APU</li>
+                        <li><span>2024</span><br>Volunteered for Merdeka Fiesta Event, APU</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>2022-2025</span><br>BSc(Hons). in Information Technology specialization in Cloud Engineering, APU, Malaysia</li>
+                        <li><span>2020-2022</span><br>12th from Ansar English School, India</li>
+                        <li><span>2019-2020</span><br>10th from Ansar English School, India</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-------portfolio----------------------->
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="work7.jpeg">
+                <div class="layer">
+                    <h3>Movie Website with CDN and AWS CloudFront</h3>
+                    <p>The project focuses on implementing an optimized Content Delivery Network (CDN) using AWS CloudFront to deliver movie content with improved speed, reliability, and global performance. It demonstrates how caching, edge locations, and cloud storage work together to reduce latency and enhance the streaming experience for users on a movie platform.</p>
+
+                </div>
+            </div>
+            <div class="work">
+                <img src="work5.webp">
+                <div class="layer">
+                    <h3>Obstacle Detection System for the Visually Impaired</h3>
+                    <p>The project is a wearable Obstacle Detection System designed for visually impaired users, using an ultrasonic sensor, tilt sensor, buzzer etc... to provide real-time auditory alerts for nearby obstacles and device orientation. Built using Arduino Uno, the system enhances user safety by detecting hazards within range and alerting the user through sound feedback.</p>
+                    
+                </div>
+            </div>
+            <div class="work">
+                <img src="work3.jpeg">
+                <div class="layer">
+                    <h3>Network & Automation</h3>
+                    <p>The project involved designing and configuring a complete enterprise network for a fictional organization using Cisco technologies, including IPv4 addressing, OSPF routing, ACLs, NTP etc...The report demonstrates the full network setup from logical topology to router configurations and verification showcasing the ability to build, secure, and automate a functional network environment.</p>
+                    
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn">See More</a>
+    </div>
+</div>
+<!-------contact-------------------------------->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fas fa-paper-plane"></i>Afiya.zaythoon@gmail.com</p>
+                <p><i class="fas fa-phone-square"></i>+60 1172477561</p>
+                <a href="Afiya Anees - CV.pdf" download class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                <span id="msg"></span>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Copyright - Afiya Anees</p>
+    </div>
+</div>
+
+
+
+<script>
+
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+
+</script>
+
+<script>
+    
+    var sidemenu = document.getElementById("sidemenu");
+
+    function openmenu(){
+        sidemenu.style.right = "0";
+    }
+    function closemenu(){
+        sidemenu.style.right = "-200px";
+    }
+
+</script>
+
+<script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbx7wlUXdnF37d9v1u8hwiDXPvNzEP4j4WZnQ6XkXdSkG8yEQCIEtgUsz7bKci2Dtujr/exec'
+  const form = document.forms['submit-to-google-sheet']
+  const msg = document.getElementById("msg")
+
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML = "Message sent successfully"
+        setTimeout(function(){
+            msg.innerHTML = ""
+        },5000)
+        form.reset()
+    })
+    .catch(error => console.error('Error!', error.message))
+  })
+</script>
+
+</body>
+</html>
